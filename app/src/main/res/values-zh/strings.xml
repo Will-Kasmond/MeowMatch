@@ -1,0 +1,451 @@
+<resources>
+    <string name="app_name">Meow Match</string>
+    <string name="brand_wordmark">Meow - Match</string>
+
+    <!-- Categories -->
+    <string name="category_all">全部</string>
+    <string name="category_tops">上装</string>
+    <string name="category_bottoms">下装</string>
+    <string name="category_dresses">连衣裙</string>
+    <string name="category_layers">外套叠穿</string>
+    <string name="category_shoes">鞋履</string>
+
+    <!-- Garment Measurements -->
+    <string name="measure_chest">胸围</string>
+    <string name="measure_length">衣长</string>
+    <string name="measure_sleeve">袖长</string>
+    <string name="measure_waist">腰围</string>
+    <string name="measure_rise">裤裆深</string>
+    <string name="measure_inseam">内裤长</string>
+    <string name="measure_bust">胸围</string>
+    <string name="measure_shoe_size">鞋码</string>
+    <string name="measure_foot_length">脚长</string>
+    <string name="measure_foot_width">脚宽</string>
+
+    <!-- Garment Colours -->
+    <string name="color_white">白色</string>
+    <string name="color_cream">奶油白</string>
+    <string name="color_oat">燕麦色</string>
+    <string name="color_beige">米色</string>
+    <string name="color_brown">棕色</string>
+    <string name="color_chocolate">深巧色</string>
+    <string name="color_grey">灰色</string>
+    <string name="color_charcoal">炭灰色</string>
+    <string name="color_black">黑色</string>
+    <string name="color_navy">藏青色</string>
+    <string name="color_blue">丹宁蓝</string>
+    <string name="color_pink">柔和粉</string>
+    <string name="color_red">红色</string>
+    <string name="color_yellow">黄色</string>
+    <string name="color_olive">橄榄绿</string>
+    <string name="color_green">绿色</string>
+    <string name="color_purple">紫色</string>
+
+    <!-- Occasions -->
+    <string name="occasion_all">全部场景</string>
+    <string name="occasion_work">通勤办公</string>
+    <string name="occasion_casual">日常休闲</string>
+    <string name="occasion_sport">运动活力</string>
+    <string name="occasion_event">正式聚会</string>
+
+    <!-- Style Preferences -->
+    <string name="style_feminine">柔美风格 (Feminine)</string>
+    <string name="style_masculine">利落风格 (Masculine)</string>
+    <string name="style_feminine_desc">探索柔美气质的穿搭灵感。</string>
+    <string name="style_masculine_desc">探索简约利落的穿搭灵感。</string>
+    <string name="style_not_chosen">未选择</string>
+
+    <!-- Units, Appearance, Text Size -->
+    <string name="units_cm">厘米 (cm)</string>
+    <string name="units_inch">英寸 (in)</string>
+    <string name="unit_short_cm">cm</string>
+    <string name="unit_short_in">in</string>
+    <string name="appearance_system">跟随系统</string>
+    <string name="appearance_light">浅色模式</string>
+    <string name="appearance_dark">深色模式</string>
+    <string name="text_size_small">小号</string>
+    <string name="text_size_medium">标准 (13pt+)</string>
+    <string name="text_size_large">大号放大</string>
+
+    <!-- Undertone & Fit & Body -->
+    <string name="undertone_warm">暖色调 (Warm)</string>
+    <string name="undertone_warm_hint">手腕血管偏绿、暖金光泽；奶油白、燕麦色、橄榄绿与深巧色更衬肤色。</string>
+    <string name="undertone_cool">冷色调 (Cool)</string>
+    <string name="undertone_cool_hint">手腕血管偏蓝紫、粉润肤调；纯白、炭灰、藏青与柔粉更显气色。</string>
+    <string name="undertone_neutral">中性调 (Neutral)</string>
+    <string name="undertone_neutral_hint">蓝绿血管均衡；暖大地色与清爽冷色调皆可轻松驾驭。</string>
+    <string name="fit_slim">修身剪裁</string>
+    <string name="fit_regular">合身标准</string>
+    <string name="fit_relaxed">宽松舒适</string>
+    <string name="body_height">身高</string>
+    <string name="body_chest">胸围</string>
+    <string name="body_waist">腰围</string>
+    <string name="body_hips">臀围</string>
+
+    <!-- Discover Tags & Community Looks -->
+    <string name="discover_for_you">为你推荐</string>
+    <string name="discover_minimal">极简风</string>
+    <string name="discover_streetwear">街头风</string>
+    <string name="discover_workwear">职场风</string>
+    <string name="discover_trending">热门趋势</string>
+
+    <string name="look_soft_tailoring">柔和剪裁</string>
+    <string name="look_soft_tailoring_note">针织衫半扎入腰，让西装长裤自然垂坠。</string>
+    <string name="look_weekend_ease">周末松弛感</string>
+    <string name="look_weekend_ease_note">白衬衫敞开叠穿，牛仔裤微卷裤脚。</string>
+    <string name="look_off_duty_layers">轻盈叠穿</string>
+    <string name="look_off_duty_layers_note">燕麦色西装外套配蓝色牛仔裤，优雅随性。</string>
+    <string name="look_playful_prep">学院巧思</string>
+    <string name="look_playful_prep_note">针织衫披搭肩头，乐福鞋配短袜。</string>
+    <string name="look_clean_lines">利落线条</string>
+    <string name="look_clean_lines_note">藏青色挺括外套搭配浅灰长裤。</string>
+    <string name="look_quiet_utility">低调工装</string>
+    <string name="look_quiet_utility_note">橄榄绿外搭融合沉稳炭灰单色系。</string>
+    <string name="look_linen_breeze">清爽棉麻</string>
+    <string name="look_linen_breeze_note">透气白棉与柔和米色，适合闷热天气。</string>
+
+    <!-- Navigation & Top Bar -->
+    <string name="nav_home">首页</string>
+    <string name="nav_add">添加</string>
+    <string name="nav_discover">发现</string>
+    <string name="cd_open_help">打开用户手册与帮助</string>
+    <string name="cd_open_profile">打开个人资料</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_welcome_back">欢迎回来。</string>
+    <string name="auth_create_account">创建你的数字衣橱。</string>
+    <string name="auth_name_label">你的名字</string>
+    <string name="auth_name_placeholder">Maya Lewis</string>
+    <string name="auth_email_label">电子邮箱</string>
+    <string name="auth_email_placeholder">you@example.com</string>
+    <string name="auth_password_label">密码</string>
+    <string name="auth_password_placeholder">请输入密码</string>
+    <string name="auth_show_password">显示密码</string>
+    <string name="auth_hide_password">隐藏密码</string>
+    <string name="auth_forgot_password">忘记密码？</string>
+    <string name="auth_forgot_message">演示模式将衣橱数据安全保存在本机。可输入任意邮箱和密码，或直接点击下方演示账号登录。</string>
+    <string name="auth_login_cta">登录</string>
+    <string name="auth_signup_cta">创建账号</string>
+    <string name="auth_demo_cta">使用演示账号体验 (Maya Lewis)</string>
+    <string name="auth_new_prompt">第一次使用 Meow - Match？</string>
+    <string name="auth_sign_up_link">注册</string>
+    <string name="auth_have_account">已有账号？</string>
+    <string name="auth_error_empty">请输入电子邮箱和密码。</string>
+    <string name="auth_continue_guest">暂不登录，继续使用</string>
+
+    <!-- Style Preference & Onboarding -->
+    <string name="style_back_login">返回登录</string>
+    <string name="style_eyebrow">定制专属衣橱</string>
+    <string name="style_heading">找到属于你的\n穿搭风格。</string>
+    <string name="style_subtitle">为你的衣橱选择一个起点，随时可在“个人资料”中更改。</string>
+    <string name="style_note">风格会随心而变，你的偏好也可以随时调整。</string>
+    <string name="style_continue">继续</string>
+    <string name="style_select_hint">请选择一种风格偏好以继续。</string>
+    <string name="profile_guest_name">访客衣橱</string>
+    <string name="profile_guest_sub">你的衣橱可在本机直接使用。需要个性化账户时可随时登录。</string>
+    <string name="profile_login_cta">登录或创建账号</string>
+    <string name="profile_login_row_sub">可选 — 随时登录或体验演示账号</string>
+
+    <string name="onboard_skip">跳过</string>
+    <string name="onboard_next">下一步</string>
+    <string name="onboard_start">开始搭配</string>
+    <string name="onboard_1_title">拍照识别，轻松入库</string>
+    <string name="onboard_1_body">在自然光下拍摄单件衣物或从相册导入，Meow - Match 会自动识别服装颜色并归类整理。</string>
+    <string name="onboard_2_title">告别繁琐打字</string>
+    <string name="onboard_2_body">通过 + 与 − 步进按钮快速调整衣物与身材尺寸，所有色卡均附带清晰文字标签。</string>
+    <string name="onboard_3_title">每日灵感，源自你的衣橱</string>
+    <string name="onboard_3_body">选择今日日程（通勤、休闲、运动、聚会），点击单品旁 ↻ 单独替换，或一键换整套搭配。</string>
+    <string name="onboard_4_title">无障碍与多语言支持</string>
+    <string name="onboard_4_body">支持肤色冷暖调匹配、无障碍字号放大，并可随时切换英文、马来文与中文界面。</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting_morning">早上好，%1$s</string>
+    <string name="home_greeting_afternoon">下午好，%1$s</string>
+    <string name="home_greeting_evening">晚上好，%1$s</string>
+    <string name="home_friend">朋友</string>
+    <string name="weather_cool_ac">18° · 凉爽 / 空调室内</string>
+    <string name="weather_warm_humid">31° · 炎热潮湿</string>
+    <string name="weather_breezy_rain">24° · 微风 / 阵雨</string>
+    <string name="home_headline">今日穿搭新灵感。</string>
+    <string name="home_subheadline">少一点纠结，多一点自在。</string>
+    <string name="home_daily_mix">每日搭配</string>
+    <string name="home_from_wardrobe">来自你的衣橱</string>
+    <string name="home_tap_to_swap">点击 ↻ 单独更换单品</string>
+    <string name="cd_swap_piece">更换 %1$s</string>
+    <string name="cd_bookmark_look">收藏穿搭</string>
+    <string name="cd_unbookmark_look">取消收藏</string>
+    <string name="home_mix_another">换一套搭配</string>
+    <string name="home_pieces_count">%1$d 件单品 · %2$s</string>
+    <string name="home_your_collection">你的收藏</string>
+    <string name="home_add_item">添加衣物</string>
+    <string name="home_wardrobe">我的衣橱</string>
+    <string name="home_wardrobe_count">%1$d 件单品</string>
+    <string name="home_saved_looks">已存穿搭</string>
+    <string name="home_saved_count">%1$d 套搭配</string>
+    <string name="home_empty_wardrobe">添加至少两件衣物即可开始生成每日穿搭。</string>
+
+    <!-- Generated Mix Titles & Notes -->
+    <string name="mix_title_soft_structure">柔和廓形</string>
+    <string name="mix_title_clean_contrast">利落对比</string>
+    <string name="mix_title_everyday_ease">日常松弛</string>
+    <string name="mix_title_warm_harmony">暖调和谐</string>
+    <string name="mix_title_cool_polish">清爽质感</string>
+    <string name="mix_sub_elevated">日常质感穿搭</string>
+    <string name="mix_sub_work">兼顾通勤得体与空调房舒适度</string>
+    <string name="mix_sub_casual">透气轻盈，自在出行</string>
+    <string name="mix_sub_sport">轻便灵活，随时出发</string>
+    <string name="mix_sub_event">得体雅致的聚会配色</string>
+    <string name="mix_undertone_match">契合你的%1$s肤色</string>
+
+    <!-- Add / Camera Screen -->
+    <string name="add_headline">录入你的下一件单品。</string>
+    <string name="add_subtitle">拍摄单件衣物，自动识别并收入衣橱。</string>
+    <string name="add_photo_preview">照片预览</string>
+    <string name="add_frame_hint">单件衣物，完整置入框内</string>
+    <string name="add_light_title">清晰照片让搭配更精准。</string>
+    <string name="add_light_body">建议使用自然光与干净简洁的背景。</string>
+    <string name="add_import_photo">导入照片</string>
+    <string name="add_capture">拍照</string>
+    <string name="add_flash_off">闪光灯关</string>
+    <string name="add_flash_on">闪光灯开</string>
+    <string name="add_enable_camera">开启相机预览</string>
+    <string name="add_quick_manual">或无照片直接添加</string>
+    <string name="add_camera_ready_hint">点击“开启相机预览”启用取景框，或使用下方导入/快速添加。</string>
+    <string name="add_review_title">确认并保存单品</string>
+    <string name="add_auto_detected">已自动识别颜色：%1$s</string>
+    <string name="add_piece_name">单品名称</string>
+    <string name="add_piece_name_placeholder">例如：纯棉白衬衫</string>
+    <string name="add_category_label">分类</string>
+    <string name="add_occasions_label">适用场景</string>
+    <string name="add_colour_label">颜色 · %1$s</string>
+    <string name="add_measurements_optional">尺码数据（可选步进器）</string>
+    <string name="add_retake">重拍</string>
+    <string name="add_save_to_wardrobe">保存到衣橱</string>
+    <string name="add_default_piece_name">%1$s%2$s</string>
+
+    <!-- Wardrobe & Item Detail & Edit -->
+    <string name="wardrobe_title">我的衣橱</string>
+    <string name="wardrobe_subtitle">共 %1$d 件单品，解锁无限穿搭可能。</string>
+    <string name="wardrobe_all_pieces">全部单品</string>
+    <string name="wardrobe_sort_recent">最近添加</string>
+    <string name="wardrobe_sort_name">名称 (A–Z)</string>
+    <string name="wardrobe_sort_color">按颜色</string>
+    <string name="wardrobe_search_placeholder">按名称或颜色筛选</string>
+    <string name="wardrobe_no_items">暂无符合筛选条件的衣物。</string>
+
+    <string name="detail_back_wardrobe">我的衣橱</string>
+    <string name="detail_edit_item">编辑单品</string>
+    <string name="detail_measurements_colour">尺寸与颜色</string>
+    <string name="detail_not_added">未添加</string>
+    <string name="detail_colour_value">颜色 · %1$s</string>
+    <string name="detail_goes_well_with">搭配推荐</string>
+    <string name="detail_in_your_wardrobe">来自你的衣橱</string>
+    <string name="detail_pair_note_neutral">来自你衣橱的经典中性色与和谐撞色单品。</string>
+    <string name="detail_pair_note_warm">温暖质感与大地色系自然呼应。</string>
+    <string name="detail_pair_note_cool">清爽冷调单品与衣橱基础款利落相衬。</string>
+
+    <string name="edit_title">编辑单品</string>
+    <string name="edit_subtitle">更新尺寸与颜色，点击保存后生效。</string>
+    <string name="edit_measurements_header">尺寸数据</string>
+    <string name="edit_clear">清除</string>
+    <string name="edit_stepper_hint">点击 + 从 %1$s 开始；每次增减 %2$s。</string>
+    <string name="edit_delete_item">从衣橱移除</string>
+    <string name="edit_cancel">取消</string>
+    <string name="edit_save">保存更改</string>
+
+    <!-- Discover & Saved Looks -->
+    <string name="discover_title">发现</string>
+    <string name="discover_subtitle">熟悉的日常基础款，焕发全新灵感。</string>
+    <string name="discover_search_placeholder">搜索单品、风格或达人</string>
+    <string name="discover_styled_by">社区穿搭灵感</string>
+    <string name="discover_wardrobe_match">衣橱已有 %1$d/%2$d 件</string>
+
+    <string name="saved_title">已存穿搭</string>
+    <string name="saved_subtitle">%1$d 套搭配 · 随时重温。</string>
+    <string name="saved_recently">最近收藏</string>
+    <string name="saved_empty">点击“每日搭配”或“发现”卡片上的书签图标即可收藏穿搭。</string>
+    <string name="saved_close">关闭</string>
+    <string name="saved_view_wardrobe">查看衣橱</string>
+    <string name="saved_remove">移除此收藏</string>
+    <string name="saved_pieces_in_look">包含单品</string>
+
+    <!-- Profile, Settings & User Manual -->
+    <string name="profile_title">个人资料</string>
+    <string name="profile_subtitle">了解你的偏好，打造更懂你的衣橱。</string>
+    <string name="profile_badge">个人档案</string>
+    <string name="profile_tagline">你的日常风格，精心策展。</string>
+    <string name="profile_edit">编辑资料</string>
+    <string name="profile_section_account">账户</string>
+    <string name="profile_personal_details">个人信息</string>
+    <string name="profile_personal_details_sub">姓名与电子邮箱</string>
+    <string name="profile_section_wardrobe">衣橱偏好</string>
+    <string name="profile_my_measurements">身材数据与肤色冷暖调</string>
+    <string name="profile_my_measurements_sub">身体围度、版型偏好与肤色检测</string>
+    <string name="profile_style_pref">风格分类</string>
+    <string name="profile_units">尺寸单位</string>
+    <string name="profile_section_app">应用偏好与无障碍</string>
+    <string name="profile_appearance">外观主题</string>
+    <string name="profile_text_size">字体大小（无障碍）</string>
+    <string name="profile_language">语言 / Language</string>
+    <string name="profile_section_help">帮助与隐私</string>
+    <string name="profile_user_manual">使用手册</string>
+    <string name="profile_user_manual_sub">快速了解衣橱功能</string>
+    <string name="profile_replay_tutorial">新手引导教程</string>
+    <string name="profile_replay_tutorial_sub">重新查看 4 步快速入门指南</string>
+    <string name="profile_privacy">隐私与数据</string>
+    <string name="profile_privacy_sub">本地存储说明、恢复演示数据与清空</string>
+    <string name="profile_sign_out">退出登录</string>
+    <string name="profile_footer_note">所有衣物照片与尺寸数据均仅保存在本设备本地。</string>
+
+    <!-- Body & Undertone Sheet -->
+    <string name="body_sheet_title">身材与肤色冷暖调</string>
+    <string name="body_sheet_subtitle">用于为你推荐更衬肤色与身形的穿搭。</string>
+    <string name="body_undertone_header">肤色冷暖调 (Undertone)</string>
+    <string name="body_scan_undertone">导入肤色照片自动检测</string>
+    <string name="body_undertone_detected">已从照片识别为%1$s肤色</string>
+    <string name="body_fit_header">偏好版型</string>
+    <string name="body_measurements_header">身体尺寸</string>
+
+    <!-- Language Picker -->
+    <string name="lang_title">语言 / Language</string>
+    <string name="lang_subtitle">选择界面语言，切换后立即生效。</string>
+    <string name="lang_english">English</string>
+    <string name="lang_malay">Bahasa Melayu (Malaysia)</string>
+    <string name="lang_chinese">中文 (简体中文)</string>
+    <string name="lang_current_name">中文</string>
+
+    <!-- Privacy & Data Sheet -->
+    <string name="privacy_title">隐私与数据</string>
+    <string name="privacy_body">Meow - Match 将你的衣橱数据、偏好设置及衣物照片完全保存在手机本地私有目录中，不会上传至任何外部服务器。</string>
+    <string name="privacy_reset_demo">恢复 12 件演示衣橱数据</string>
+    <string name="privacy_clear_wardrobe">清空衣橱全部衣物</string>
+
+    <!-- User Manual -->
+    <string name="manual_back">返回</string>
+    <string name="manual_title">使用手册</string>
+    <string name="manual_subtitle">Meow - Match 快速上手指南。</string>
+    <string name="manual_tab_add">添加衣物</string>
+    <string name="manual_tab_around">页面导航</string>
+    <string name="manual_tab_profile">资料与设置</string>
+    <string name="manual_s1_eyebrow">01 · 添加衣物</string>
+    <string name="manual_s1_title">录入新单品</string>
+    <string name="manual_s1_step1">1. 打开添加 — 点击底部导航栏“添加 (+)”，或衣橱页右上角“+ 添加衣物”。</string>
+    <string name="manual_s1_step2">2. 对准单件衣物 — 在自然光下将单件衣物完整放入取景框内。</string>
+    <string name="manual_s1_step3">3. 拍照或导入 — 点击拍照或导入照片，系统会自动识别颜色，并可用 + / − 按钮轻松录入尺寸。</string>
+    <string name="manual_open_add">前往添加衣物</string>
+    <string name="manual_s2_eyebrow">02 · 页面导航</string>
+    <string name="manual_s2_title">核心功能一览</string>
+    <string name="manual_s2_home">首页 — 选择今日场景（通勤、休闲、运动、聚会），点击单品旁 ↻ 单独替换，或点击“换一套搭配”。</string>
+    <string name="manual_s2_wardrobe">我的衣橱 — 按分类筛选衣物，点击单品查看尺寸、色卡及衣橱内“搭配推荐”。</string>
+    <string name="manual_s2_discover">发现与已存穿搭 — 浏览社区灵感，点击书签收藏喜爱的造型。</string>
+    <string name="manual_open_home">前往首页</string>
+    <string name="manual_s3_eyebrow">03 · 个人资料与无障碍</string>
+    <string name="manual_s3_title">个性化设置</string>
+    <string name="manual_s3_body">点击右上角姓名首字母进入个人资料，可设置柔美/利落风格偏好、检测肤色冷暖调、放大字体大小，或随时切换英文、马来文与中文。</string>
+
+    <!-- Gemini Camera Bot & Nano Banana -->
+    <string name="cd_open_gemini_bot">打开 Gemini 穿搭助手与 Nano Banana</string>
+    <string name="gemini_bot_pill">Gemini 助手 · Nano Banana</string>
+    <string name="gemini_bot_title">Gemini 智能穿搭助手</string>
+    <string name="gemini_bot_subtitle">识别拍摄衣物、通过内置函数调用混搭造型，并用 Nano Banana 生成平铺穿搭图。</string>
+    <string name="gemini_scanning_banner">Gemini 正在识别您的衣物…</string>
+    <string name="gemini_identified_badge">由 %1$s 识别</string>
+    <string name="gemini_nano_banana_studio_btn">Nano Banana 影棚平铺美化</string>
+    <string name="gemini_nano_banana_working">Nano Banana 正在生成图像…</string>
+    <string name="gemini_nano_banana_done">已应用 Nano Banana 影棚图像</string>
+    <string name="gemini_mix_with_bot_btn">用 Gemini 助手智能混搭</string>
+    <string name="gemini_home_bot_cta">Gemini 助手 · Nano Banana 混搭</string>
+    <string name="gemini_status_firebase">Firebase AI Logic</string>
+    <string name="gemini_status_api_key">Gemini + Nano Banana</string>
+    <string name="gemini_status_ondevice">Gemini Nano（端侧）</string>
+    <string name="gemini_status_smart">本地智能造型引擎</string>
+    <string name="gemini_config_title">Gemini 与 Nano Banana 配置</string>
+    <string name="gemini_config_desc">配置 google-services.json 后自动启用 Firebase AI Logic（gemini-4-hydrogen 与 gemini-nano-banana-3），也可在下方粘贴 Gemini API 密钥，或在支持的设备上使用 ML Kit 端侧 Gemini Nano。</string>
+    <string name="gemini_api_key_label">Gemini 开发者 API 密钥（可选）</string>
+    <string name="gemini_api_key_placeholder">粘贴 AI Studio 密钥 (AIza…)</string>
+    <string name="gemini_api_key_save">保存密钥</string>
+    <string name="gemini_api_key_clear">清除密钥</string>
+    <string name="gemini_prompt_placeholder">让 Gemini 识别、保存单品或搭配一套造型…</string>
+    <string name="gemini_chip_identify">识别并保存拍摄衣物</string>
+    <string name="gemini_chip_mix_work">搭配通勤造型</string>
+    <string name="gemini_chip_mix_casual">搭配休闲造型</string>
+    <string name="gemini_chip_nano_flatlay">Nano Banana 穿搭平铺图</string>
+    <string name="gemini_chip_save_look">收藏当前穿搭</string>
+    <string name="gemini_tool_called">调用函数：%1$s</string>
+    <string name="gemini_card_saved_item">已存入衣橱</string>
+    <string name="gemini_card_save_item">存入衣橱</string>
+    <string name="gemini_card_outfit_ready">Gemini 混搭方案</string>
+    <string name="gemini_card_apply_home">应用到首页</string>
+    <string name="gemini_card_save_look">收藏穿搭</string>
+    <string name="gemini_card_look_saved">穿搭已收藏</string>
+    <string name="gemini_card_nano_preview">Nano Banana 穿搭效果图</string>
+    <string name="gemini_welcome_message">你好！拍摄或导入衣物照片，或让我用你的衣橱单品自由混搭。我会通过内置函数调用自动识别并保存衣物、搭配不同场合造型，并使用 Nano Banana 生成精致的平铺穿搭图。</string>
+
+    <!-- Smart Camera Live Recognition & Precision Review -->
+    <string name="scan_mode_auto">自动识别</string>
+    <string name="scan_live_searching">对准单件衣物 — 点击画面对焦测光</string>
+    <string name="scan_live_detected">实时识别：%1$s · %2$d%%</string>
+    <string name="scan_hint_move_closer">请稍微靠近，让衣物充满取景框</string>
+    <string name="scan_flip_camera">切换镜头</string>
+    <string name="scan_focus_metered">已对焦测光</string>
+    <string name="scan_confidence_badge">%1$s · %2$d%% 匹配度</string>
+    <string name="scan_other_matches">其他可能识别结果（点击切换）</string>
+    <string name="scan_detected_colors">从照片提取的主色</string>
+    <string name="scan_reanalyze_btn">重新识别单品</string>
+
+    <!-- Local GPS Temperature & Weather Sync -->
+    <string name="weather_live_pill_format">%1$d° · %2$s</string>
+    <string name="weather_syncing_short">定位同步中…</string>
+    <string name="weather_menu_gps_live">本地 GPS 实时天气</string>
+    <string name="weather_menu_gps_city">GPS · %1$s</string>
+    <string name="weather_menu_gps_details">体感 %1$d° · 湿度 %2$d%%</string>
+    <string name="weather_menu_sync_now">同步本地 GPS 天气</string>
+    <string name="weather_menu_refresh_gps">刷新 GPS 天气</string>
+    <string name="weather_menu_need_permission">点击授权位置信息以获取实时天气</string>
+    <string name="weather_menu_location_off">请开启设备定位服务 (GPS)</string>
+    <string name="weather_menu_sync_failed">获取天气失败，点击重试</string>
+    <string name="weather_menu_presets_header">手动切换场景</string>
+    <string name="weather_cond_sunny">晴朗</string>
+    <string name="weather_cond_clear_night">晴朗</string>
+    <string name="weather_cond_hot_humid">炎热潮湿</string>
+    <string name="weather_cond_partly_cloudy">多云</string>
+    <string name="weather_cond_cloudy">阴天</string>
+    <string name="weather_cond_breezy">微风</string>
+    <string name="weather_cond_cool">凉爽</string>
+    <string name="weather_cond_cold">寒冷</string>
+    <string name="weather_cond_foggy">有雾</string>
+    <string name="weather_cond_drizzle">小雨</string>
+    <string name="weather_cond_rain">降雨</string>
+    <string name="weather_cond_storm">雷阵雨</string>
+    <string name="weather_cond_snow">降雪</string>
+
+    <!-- Google Account Sign-In & Account Management -->
+    <string name="auth_google_cta">使用 Google 账号继续</string>
+    <string name="auth_google_signing_in">正在连接 Google 账号…</string>
+    <string name="auth_or_email_divider">或使用邮箱登录</string>
+    <string name="auth_google_cancelled">已取消 Google 登录。</string>
+    <string name="auth_google_failed">无法使用 Google 登录，请重试。</string>
+    <string name="auth_email_failed">登录失败：%1$s</string>
+    <string name="auth_reset_sent">重置密码链接已发送至 %1$s。</string>
+    <string name="profile_google_badge">Google 账号</string>
+    <string name="profile_email_badge">邮箱账号</string>
+    <string name="profile_demo_badge">演示账号</string>
+    <string name="profile_google_row_title">使用 Google 账号登录</string>
+    <string name="profile_google_row_sub">使用此设备上的 Google 账号一键登录</string>
+    <string name="profile_switch_google_title">切换 Google 账号</string>
+    <string name="profile_switch_google_sub">当前登录 %1$s — 点击切换其他账号</string>
+    <string name="profile_other_login_cta">使用邮箱或演示账号</string>
+
+    <!-- Daily Mix 3-Box Layout (Shirts + Combo, Footwear, Pants) -->
+    <string name="mix_box_shirts">上装</string>
+    <string name="mix_box_shirts_combo">上装 · 叠穿</string>
+    <string name="mix_box_footwear">鞋履</string>
+    <string name="mix_box_pants">裤装</string>
+    <string name="mix_add_combo">+ 叠穿</string>
+    <string name="mix_remove_combo">单穿</string>
+    <string name="cd_add_shirt_combo">为上装添加外套叠穿组合</string>
+    <string name="cd_remove_shirt_combo">移除上装叠穿外套</string>
+    <string name="mix_empty_shirts">添加上装</string>
+    <string name="mix_empty_footwear">添加鞋履</string>
+    <string name="mix_empty_pants">添加裤装</string>
+</resources>

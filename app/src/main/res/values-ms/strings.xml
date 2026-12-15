@@ -1,0 +1,451 @@
+<resources>
+    <string name="app_name">Meow Match</string>
+    <string name="brand_wordmark">Meow - Match</string>
+
+    <!-- Categories -->
+    <string name="category_all">Semua</string>
+    <string name="category_tops">Baju Atas</string>
+    <string name="category_bottoms">Seluar &amp; Skirt</string>
+    <string name="category_dresses">Gaun</string>
+    <string name="category_layers">Lapisan Luar</string>
+    <string name="category_shoes">Kasut</string>
+
+    <!-- Garment Measurements -->
+    <string name="measure_chest">Dada</string>
+    <string name="measure_length">Labuh</string>
+    <string name="measure_sleeve">Lengan</string>
+    <string name="measure_waist">Pinggang</string>
+    <string name="measure_rise">Cawat</string>
+    <string name="measure_inseam">Labuh Dalam</string>
+    <string name="measure_bust">Dada</string>
+    <string name="measure_shoe_size">Saiz kasut</string>
+    <string name="measure_foot_length">Panjang kaki</string>
+    <string name="measure_foot_width">Lebar kaki</string>
+
+    <!-- Garment Colours -->
+    <string name="color_white">Putih</string>
+    <string name="color_cream">Krim</string>
+    <string name="color_oat">Oat</string>
+    <string name="color_beige">Kuning air (Beige)</string>
+    <string name="color_brown">Coklat</string>
+    <string name="color_chocolate">Coklat Gelap</string>
+    <string name="color_grey">Kelabu</string>
+    <string name="color_charcoal">Arang</string>
+    <string name="color_black">Hitam</string>
+    <string name="color_navy">Biru Gelap</string>
+    <string name="color_blue">Biru</string>
+    <string name="color_pink">Merah Jambu</string>
+    <string name="color_red">Merah</string>
+    <string name="color_yellow">Kuning</string>
+    <string name="color_olive">Zaitun</string>
+    <string name="color_green">Hijau</string>
+    <string name="color_purple">Ungu</string>
+
+    <!-- Occasions -->
+    <string name="occasion_all">Semua acara</string>
+    <string name="occasion_work">Kerja</string>
+    <string name="occasion_casual">Santai</string>
+    <string name="occasion_sport">Sukan</string>
+    <string name="occasion_event">Majlis</string>
+
+    <!-- Style Preferences -->
+    <string name="style_feminine">Feminin</string>
+    <string name="style_masculine">Maskulin</string>
+    <string name="style_feminine_desc">Terokai inspirasi pakaian gaya feminin.</string>
+    <string name="style_masculine_desc">Terokai inspirasi pakaian gaya maskulin.</string>
+    <string name="style_not_chosen">Belum dipilih</string>
+
+    <!-- Units, Appearance, Text Size -->
+    <string name="units_cm">Sentimeter (cm)</string>
+    <string name="units_inch">Inci (in)</string>
+    <string name="unit_short_cm">cm</string>
+    <string name="unit_short_in">in</string>
+    <string name="appearance_system">Ikut sistem</string>
+    <string name="appearance_light">Cerah</string>
+    <string name="appearance_dark">Gelap</string>
+    <string name="text_size_small">Kecil</string>
+    <string name="text_size_medium">Sederhana (13pt+)</string>
+    <string name="text_size_large">Besar</string>
+
+    <!-- Undertone & Fit & Body -->
+    <string name="undertone_warm">Hangat (Warm)</string>
+    <string name="undertone_warm_hint">Urat pergelangan kehijauan, seri keemasan; warna krim, oat, zaitun dan coklat gelap sesuai untuk anda.</string>
+    <string name="undertone_cool">Sejuk (Cool)</string>
+    <string name="undertone_cool_hint">Urat pergelangan kebiruan, tona merah jambu; putih bersih, arang, biru gelap dan merah jambu menyerlahkan anda.</string>
+    <string name="undertone_neutral">Neutral</string>
+    <string name="undertone_neutral_hint">Urat biru-hijau seimbang; kedua-dua tona hangat dan klasik sejuk tampak serasi.</string>
+    <string name="fit_slim">Potongan Ramping</string>
+    <string name="fit_regular">Potongan Biasa</string>
+    <string name="fit_relaxed">Potongan Longgar</string>
+    <string name="body_height">Tinggi</string>
+    <string name="body_chest">Dada</string>
+    <string name="body_waist">Pinggang</string>
+    <string name="body_hips">Pinggul</string>
+
+    <!-- Discover Tags & Community Looks -->
+    <string name="discover_for_you">Untuk anda</string>
+    <string name="discover_minimal">Minimalis</string>
+    <string name="discover_streetwear">Gaya Jalanan</string>
+    <string name="discover_workwear">Gaya Kerja</string>
+    <string name="discover_trending">Terkini</string>
+
+    <string name="look_soft_tailoring">Potongan lembut</string>
+    <string name="look_soft_tailoring_note">Selitkan separuh baju kait. Biarkan seluar beralun kemas.</string>
+    <string name="look_weekend_ease">Santai hujung minggu</string>
+    <string name="look_weekend_ease_note">Kemeja putih dibuka santai. Seluar denim dilipat hujung.</string>
+    <string name="look_off_duty_layers">Lapisan santai</string>
+    <string name="look_off_duty_layers_note">Blazer warna oat. Jeans biru. Padanan ringkas bergaya.</string>
+    <string name="look_playful_prep">Gaya rapi ceria</string>
+    <string name="look_playful_prep_note">Baju kait di bahu. Kasut loafer bersama stoking.</string>
+    <string name="look_clean_lines">Garisan kemas</string>
+    <string name="look_clean_lines_note">Lapisan biru gelap berstruktur bersama seluar kelabu lembut.</string>
+    <string name="look_quiet_utility">Utiliti tenang</string>
+    <string name="look_quiet_utility_note">Lapisan luar zaitun dipadankan dengan rona arang monokrom.</string>
+    <string name="look_linen_breeze">Bayu kapas nyaman</string>
+    <string name="look_linen_breeze_note">Kapas putih bernafas dan rona beige sesuai untuk cuaca panas lembap.</string>
+
+    <!-- Navigation & Top Bar -->
+    <string name="nav_home">Utama</string>
+    <string name="nav_add">Tambah</string>
+    <string name="nav_discover">Teroka</string>
+    <string name="cd_open_help">Buka panduan pengguna dan bantuan</string>
+    <string name="cd_open_profile">Buka profil anda</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_welcome_back">Selamat kembali.</string>
+    <string name="auth_create_account">Bina almari digital anda.</string>
+    <string name="auth_name_label">Nama anda</string>
+    <string name="auth_name_placeholder">Maya Lewis</string>
+    <string name="auth_email_label">Alamat e-mel</string>
+    <string name="auth_email_placeholder">anda@contoh.com</string>
+    <string name="auth_password_label">Kata laluan</string>
+    <string name="auth_password_placeholder">Masukkan kata laluan</string>
+    <string name="auth_show_password">Tunjuk kata laluan</string>
+    <string name="auth_hide_password">Sembunyi kata laluan</string>
+    <string name="auth_forgot_password">Lupa kata laluan?</string>
+    <string name="auth_forgot_message">Mod demo menyimpan almari anda terus pada peranti ini. Masukkan sebarang e-mel dan kata laluan, atau guna Profil Demo di bawah.</string>
+    <string name="auth_login_cta">Log masuk</string>
+    <string name="auth_signup_cta">Cipta akaun</string>
+    <string name="auth_demo_cta">Teruskan dengan Profil Demo (Maya Lewis)</string>
+    <string name="auth_new_prompt">Baru di Meow - Match?</string>
+    <string name="auth_sign_up_link">Daftar</string>
+    <string name="auth_have_account">Sudah mempunyai akaun?</string>
+    <string name="auth_error_empty">Sila masukkan e-mel dan kata laluan anda.</string>
+    <string name="auth_continue_guest">Teruskan tanpa log masuk</string>
+
+    <!-- Style Preference & Onboarding -->
+    <string name="style_back_login">Kembali ke log masuk</string>
+    <string name="style_eyebrow">IKUT CITARASA ANDA</string>
+    <string name="style_heading">Pilih gaya\npilihan anda.</string>
+    <string name="style_subtitle">Pilih titik permulaan almari anda. Anda boleh menukarnya bila-bila masa di Profil.</string>
+    <string name="style_note">Gaya anda boleh berubah. Begitu juga pilihan anda.</string>
+    <string name="style_continue">Teruskan</string>
+    <string name="style_select_hint">Pilih satu kategori gaya untuk bermula.</string>
+    <string name="profile_guest_name">Almari Tetamu</string>
+    <string name="profile_guest_sub">Almari anda sedia digunakan terus pada peranti ini. Log masuk bila-bila masa untuk memperibadikan akaun anda.</string>
+    <string name="profile_login_cta">Log masuk atau cipta akaun</string>
+    <string name="profile_login_row_sub">Pilihan — log masuk atau guna profil demo bila-bila masa</string>
+
+    <string name="onboard_skip">Langkau</string>
+    <string name="onboard_next">Seterusnya</string>
+    <string name="onboard_start">Mula bergaya</string>
+    <string name="onboard_1_title">Imbas pakaian dalam beberapa saat</string>
+    <string name="onboard_1_body">Tangkap gambar satu pakaian dalam cahaya semula jadi atau import foto. Meow - Match mengesan warna pakaian dan menyusunnya secara automatik.</string>
+    <string name="onboard_2_title">Tanpa menaip yang rumit</string>
+    <string name="onboard_2_body">Laraskan ukuran pakaian atau badan dengan mudah menggunakan butang + dan − serta pilihan warna berlabel jelas.</string>
+    <string name="onboard_3_title">Padanan harian dari almari sendiri</string>
+    <string name="onboard_3_body">Pilih jadual harian (Kerja, Santai, Sukan, Majlis). Tekan ↻ pada mana-mana helaian untuk menukarnya atau jana padanan baharu.</string>
+    <string name="onboard_4_title">Inklusif &amp; dwibahasa</string>
+    <string name="onboard_4_body">Padankan warna mengikut tona kulit, besarkan saiz teks untuk keselesaan, dan tukar antara Bahasa Melayu, Inggeris, dan Cina bila-bila masa.</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting_morning">SELAMAT PAGI, %1$s</string>
+    <string name="home_greeting_afternoon">SELAMAT PETANG, %1$s</string>
+    <string name="home_greeting_evening">SELAMAT MALAM, %1$s</string>
+    <string name="home_friend">KAWAN</string>
+    <string name="weather_cool_ac">18° · Sejuk / Berhawa dingin</string>
+    <string name="weather_warm_humid">31° · Panas &amp; lembap</string>
+    <string name="weather_breezy_rain">24° · Berangin / Hujan</string>
+    <string name="home_headline">Padanan segar untuk hari ini.</string>
+    <string name="home_subheadline">Kurang pening memilih baju. Lebih yakin menjadi diri anda.</string>
+    <string name="home_daily_mix">PADANAN HARIAN</string>
+    <string name="home_from_wardrobe">Dari almari anda</string>
+    <string name="home_tap_to_swap">Tekan ↻ untuk tukar helaian</string>
+    <string name="cd_swap_piece">Tukar %1$s</string>
+    <string name="cd_bookmark_look">Simpan gaya</string>
+    <string name="cd_unbookmark_look">Buang gaya disimpan</string>
+    <string name="home_mix_another">Jana padanan lain</string>
+    <string name="home_pieces_count">%1$d helaian · %2$s</string>
+    <string name="home_your_collection">Koleksi anda</string>
+    <string name="home_add_item">Tambah baju</string>
+    <string name="home_wardrobe">Almari</string>
+    <string name="home_wardrobe_count">%1$d helaian</string>
+    <string name="home_saved_looks">Gaya disimpan</string>
+    <string name="home_saved_count">%1$d padanan</string>
+    <string name="home_empty_wardrobe">Tambah sekurang-kurangnya dua helaian untuk mula menjana padanan harian.</string>
+
+    <!-- Generated Mix Titles & Notes -->
+    <string name="mix_title_soft_structure">Struktur lembut</string>
+    <string name="mix_title_clean_contrast">Kontras kemas</string>
+    <string name="mix_title_everyday_ease">Selesa setiap hari</string>
+    <string name="mix_title_warm_harmony">Harmoni hangat</string>
+    <string name="mix_title_cool_polish">Kemas menawan</string>
+    <string name="mix_sub_elevated">Gaya harian yang rapi</string>
+    <string name="mix_sub_work">Sesuai untuk pejabat &amp; bilik berhawa dingin</string>
+    <string name="mix_sub_casual">Bernafas &amp; selesa sepanjang hari</string>
+    <string name="mix_sub_sport">Ringan &amp; mudah bergerak</string>
+    <string name="mix_sub_event">Palet kemas untuk majlis</string>
+    <string name="mix_undertone_match">Serasi dengan tona kulit %1$s anda</string>
+
+    <!-- Add / Camera Screen -->
+    <string name="add_headline">Tambah pakaian baharu.</string>
+    <string name="add_subtitle">Ambil gambar pakaian untuk mengenal pasti warna dan kategorinya.</string>
+    <string name="add_photo_preview">Pratonton foto</string>
+    <string name="add_frame_hint">Satu pakaian, penuh dalam bingkai</string>
+    <string name="add_light_title">Foto yang jelas menghasilkan padanan tepat.</string>
+    <string name="add_light_body">Gunakan cahaya semula jadi dan latar belakang ringkas.</string>
+    <string name="add_import_photo">Import foto</string>
+    <string name="add_capture">Tangkap</string>
+    <string name="add_flash_off">Denyar mati</string>
+    <string name="add_flash_on">Denyar hidup</string>
+    <string name="add_enable_camera">Benarkan kamera</string>
+    <string name="add_quick_manual">Atau tambah tanpa foto</string>
+    <string name="add_camera_ready_hint">Tekan Benarkan kamera untuk pratonton langsung, atau Tangkap / Import di bawah.</string>
+    <string name="add_review_title">Kenal pasti &amp; simpan pakaian</string>
+    <string name="add_auto_detected">Warna dikesan automatik: %1$s</string>
+    <string name="add_piece_name">Nama pakaian</string>
+    <string name="add_piece_name_placeholder">cth. Kemeja kapas putih</string>
+    <string name="add_category_label">Kategori</string>
+    <string name="add_occasions_label">Acara &amp; keselesaan</string>
+    <string name="add_colour_label">Warna · %1$s</string>
+    <string name="add_measurements_optional">Ukuran (butang + / − pilihan)</string>
+    <string name="add_retake">Ambil semula</string>
+    <string name="add_save_to_wardrobe">Simpan ke almari</string>
+    <string name="add_default_piece_name">%1$s %2$s</string>
+
+    <!-- Wardrobe & Item Detail & Edit -->
+    <string name="wardrobe_title">Almari anda</string>
+    <string name="wardrobe_subtitle">%1$d helaian. Pelbagai gaya untuk digayakan.</string>
+    <string name="wardrobe_all_pieces">Semua pakaian</string>
+    <string name="wardrobe_sort_recent">Baru ditambah</string>
+    <string name="wardrobe_sort_name">Nama (A–Z)</string>
+    <string name="wardrobe_sort_color">Warna</string>
+    <string name="wardrobe_search_placeholder">Cari nama pakaian atau warna</string>
+    <string name="wardrobe_no_items">Tiada pakaian yang sepadan dengan tapisan ini.</string>
+
+    <string name="detail_back_wardrobe">Almari anda</string>
+    <string name="detail_edit_item">Sunting</string>
+    <string name="detail_measurements_colour">Ukuran &amp; warna</string>
+    <string name="detail_not_added">Belum diisi</string>
+    <string name="detail_colour_value">Warna · %1$s</string>
+    <string name="detail_goes_well_with">Sesuai dipadankan dengan</string>
+    <string name="detail_in_your_wardrobe">Dalam almari anda</string>
+    <string name="detail_pair_note_neutral">Rona neutral seimbang dan warna pelengkap dari almari anda.</string>
+    <string name="detail_pair_note_warm">Tekstur hangat dan rona bumi yang tampak semula jadi bersama.</string>
+    <string name="detail_pair_note_cool">Rona sejuk kemas dipadankan dengan pakaian asas klasik.</string>
+
+    <string name="edit_title">Sunting pakaian</string>
+    <string name="edit_subtitle">Kemas kini ukuran dan warna. Perubahan hanya disimpan apabila anda menekan Simpan.</string>
+    <string name="edit_measurements_header">Ukuran</string>
+    <string name="edit_clear">Kosongkan</string>
+    <string name="edit_stepper_hint">Tekan + untuk mula pada %1$s; laras sebanyak %2$s.</string>
+    <string name="edit_delete_item">Buang dari almari</string>
+    <string name="edit_cancel">Batal</string>
+    <string name="edit_save">Simpan perubahan</string>
+
+    <!-- Discover & Saved Looks -->
+    <string name="discover_title">Teroka</string>
+    <string name="discover_subtitle">Pakaian biasa. Sudut pandang berbeza.</string>
+    <string name="discover_search_placeholder">Cari pakaian, gaya atau pencipta</string>
+    <string name="discover_styled_by">Digayakan oleh komuniti</string>
+    <string name="discover_wardrobe_match">%1$d/%2$d dalam almari</string>
+
+    <string name="saved_title">Gaya disimpan</string>
+    <string name="saved_subtitle">%1$d padanan · Untuk rujukan anda.</string>
+    <string name="saved_recently">BARU DISIMPAN</string>
+    <string name="saved_empty">Tekan ikon penanda buku pada Padanan Harian atau Teroka untuk menyimpan gaya di sini.</string>
+    <string name="saved_close">Tutup</string>
+    <string name="saved_view_wardrobe">Lihat almari</string>
+    <string name="saved_remove">Buang gaya disimpan</string>
+    <string name="saved_pieces_in_look">Helaian dalam gaya ini</string>
+
+    <!-- Profile, Settings & User Manual -->
+    <string name="profile_title">Profil anda</string>
+    <string name="profile_subtitle">Sedikit tentang anda. Almari yang serasi dengan diri anda.</string>
+    <string name="profile_badge">PROFIL ANDA</string>
+    <string name="profile_tagline">Gaya harian anda, tersusun rapi.</string>
+    <string name="profile_edit">Sunting profil</string>
+    <string name="profile_section_account">AKAUN</string>
+    <string name="profile_personal_details">Butiran peribadi</string>
+    <string name="profile_personal_details_sub">Nama dan alamat e-mel</string>
+    <string name="profile_section_wardrobe">ALMARI ANDA</string>
+    <string name="profile_my_measurements">Ukuran badan &amp; tona kulit</string>
+    <string name="profile_my_measurements_sub">Ukuran badan, potongan pilihan dan tona kulit</string>
+    <string name="profile_style_pref">Pilihan gaya</string>
+    <string name="profile_units">Unit ukuran</string>
+    <string name="profile_section_app">TETAPAN APLIKASI &amp; KEBOLEHCAPAIAN</string>
+    <string name="profile_appearance">Paparan tema</string>
+    <string name="profile_text_size">Saiz teks (Kebolehcapaian)</string>
+    <string name="profile_language">Bahasa / Language</string>
+    <string name="profile_section_help">BANTUAN &amp; PRIVASI</string>
+    <string name="profile_user_manual">Manual pengguna</string>
+    <string name="profile_user_manual_sub">Panduan lengkap menggunakan almari anda</string>
+    <string name="profile_replay_tutorial">Tutorial pengenalan</string>
+    <string name="profile_replay_tutorial_sub">Ulang semula panduan pantas 4 langkah</string>
+    <string name="profile_privacy">Privasi &amp; data</string>
+    <string name="profile_privacy_sub">Storan peranti, set semula demo dan kawalan data</string>
+    <string name="profile_sign_out">Log keluar</string>
+    <string name="profile_footer_note">Semua foto pakaian dan ukuran disimpan secara peribadi dalam peranti ini sahaja.</string>
+
+    <!-- Body & Undertone Sheet -->
+    <string name="body_sheet_title">Ukuran badan &amp; tona kulit</string>
+    <string name="body_sheet_subtitle">Digunakan untuk menyesuaikan warna pakaian dan potongan kepada anda.</string>
+    <string name="body_undertone_header">Tona dasar kulit (Undertone)</string>
+    <string name="body_scan_undertone">Imbas foto kulit untuk kesan automatik</string>
+    <string name="body_undertone_detected">Tona kulit %1$s dikesan daripada foto</string>
+    <string name="body_fit_header">Potongan pakaian pilihan</string>
+    <string name="body_measurements_header">Ukuran badan</string>
+
+    <!-- Language Picker -->
+    <string name="lang_title">Bahasa / Language</string>
+    <string name="lang_subtitle">Pilih bahasa. Semua skrin dikemas kini serta-merta.</string>
+    <string name="lang_english">English</string>
+    <string name="lang_malay">Bahasa Melayu (Malaysia)</string>
+    <string name="lang_chinese">中文 (Mandarin Chinese)</string>
+    <string name="lang_current_name">Bahasa Melayu</string>
+
+    <!-- Privacy & Data Sheet -->
+    <string name="privacy_title">Privasi &amp; data</string>
+    <string name="privacy_body">Meow - Match menyimpan data almari, pilihan gaya, dan foto pakaian anda sepenuhnya di dalam storan peribadi telefon anda. Tiada data dimuat naik ke pelayan luar.</string>
+    <string name="privacy_reset_demo">Set semula ke 12 pakaian demo</string>
+    <string name="privacy_clear_wardrobe">Kosongkan semua pakaian dalam almari</string>
+
+    <!-- User Manual -->
+    <string name="manual_back">Kembali</string>
+    <string name="manual_title">Manual pengguna</string>
+    <string name="manual_subtitle">Panduan ringkas Meow - Match.</string>
+    <string name="manual_tab_add">Tambah baju</string>
+    <string name="manual_tab_around">Navigasi</string>
+    <string name="manual_tab_profile">Profil &amp; bantuan</string>
+    <string name="manual_s1_eyebrow">01 · TAMBAH BAJU</string>
+    <string name="manual_s1_title">Tambah pakaian baharu</string>
+    <string name="manual_s1_step1">1. Buka Tambah — Tekan Tambah (+) pada bar bawah, atau + Tambah baju di dalam Almari anda.</string>
+    <string name="manual_s1_step2">2. Bingkaikan satu pakaian — Pastikan keseluruhan pakaian berada di dalam bingkai panduan dengan cahaya semula jadi.</string>
+    <string name="manual_s1_step3">3. Tangkap atau import — Tekan Tangkap atau Import foto. Warna dikesan secara automatik dan ukuran menggunakan butang + / −.</string>
+    <string name="manual_open_add">Buka Tambah baju</string>
+    <string name="manual_s2_eyebrow">02 · NAVIGASI</string>
+    <string name="manual_s2_title">Kenali skrin utama</string>
+    <string name="manual_s2_home">Utama — Pilih acara (Kerja, Santai, Sukan, Majlis), tekan ↻ pada mana-mana helaian untuk menukar, atau tekan Jana padanan lain.</string>
+    <string name="manual_s2_wardrobe">Almari anda — Tapis mengikut kategori, buka pakaian untuk lihat ukuran, label warna, dan cadangan Sesuai dipadankan dengan.</string>
+    <string name="manual_s2_discover">Teroka &amp; Gaya disimpan — Lihat inspirasi komuniti dan tanda buku gaya kegemaran anda.</string>
+    <string name="manual_open_home">Buka Utama</string>
+    <string name="manual_s3_eyebrow">03 · PROFIL &amp; KEBOLEHCAPAIAN</string>
+    <string name="manual_s3_title">Sesuaikan untuk anda</string>
+    <string name="manual_s3_body">Tekan huruf pangkal nama di penjuru kanan atas untuk memilih gaya Feminin/Maskulin, mengesan tona kulit, membesarkan saiz teks, atau menukar bahasa antara Bahasa Melayu, Inggeris, dan Cina.</string>
+
+    <!-- Gemini Camera Bot & Nano Banana -->
+    <string name="cd_open_gemini_bot">Buka Bot Penggaya Gemini &amp; Nano Banana</string>
+    <string name="gemini_bot_pill">Bot Gemini · Nano Banana</string>
+    <string name="gemini_bot_title">Bot Penggaya Gemini</string>
+    <string name="gemini_bot_subtitle">Kenal pasti pakaian diimbas, suai padan pakaian dengan panggilan fungsi, dan jana imej Nano Banana.</string>
+    <string name="gemini_scanning_banner">Gemini sedang mengenal pasti pakaian anda…</string>
+    <string name="gemini_identified_badge">Dikenal pasti oleh %1$s</string>
+    <string name="gemini_nano_banana_studio_btn">Potongan Studio Nano Banana</string>
+    <string name="gemini_nano_banana_working">Nano Banana sedang menjana…</string>
+    <string name="gemini_nano_banana_done">Imej studio Nano Banana digunakan</string>
+    <string name="gemini_mix_with_bot_btn">Suai Padan dengan Bot Gemini</string>
+    <string name="gemini_home_bot_cta">Bot Gemini · Padanan Nano Banana</string>
+    <string name="gemini_status_firebase">Firebase AI Logic</string>
+    <string name="gemini_status_api_key">Gemini + Nano Banana</string>
+    <string name="gemini_status_ondevice">Gemini Nano (Pada peranti)</string>
+    <string name="gemini_status_smart">Penggaya Pintar Tempatan</string>
+    <string name="gemini_config_title">Tetapan Gemini &amp; Nano Banana</string>
+    <string name="gemini_config_desc">Menggunakan Firebase AI Logic (gemini-4-hydrogen &amp; gemini-nano-banana-3) apabila google-services.json tersedia, kunci API Gemini pilihan di bawah, atau Gemini Nano pada peranti melalui ML Kit GenAI.</string>
+    <string name="gemini_api_key_label">Kunci API Pembangun Gemini (pilihan)</string>
+    <string name="gemini_api_key_placeholder">Tampal kunci AI Studio (AIza…)</string>
+    <string name="gemini_api_key_save">Simpan kunci</string>
+    <string name="gemini_api_key_clear">Padam kunci</string>
+    <string name="gemini_prompt_placeholder">Minta Gemini kenal pasti, simpan, atau padankan pakaian…</string>
+    <string name="gemini_chip_identify">Kenal pasti &amp; simpan imbasan</string>
+    <string name="gemini_chip_mix_work">Padanan Kerja</string>
+    <string name="gemini_chip_mix_casual">Padanan Santai</string>
+    <string name="gemini_chip_nano_flatlay">Flat-lay Nano Banana</string>
+    <string name="gemini_chip_save_look">Simpan gaya ini</string>
+    <string name="gemini_tool_called">Fungsi: %1$s</string>
+    <string name="gemini_card_saved_item">Disimpan ke almari</string>
+    <string name="gemini_card_save_item">Simpan pakaian</string>
+    <string name="gemini_card_outfit_ready">Suai Padan Gemini</string>
+    <string name="gemini_card_apply_home">Guna di Utama</string>
+    <string name="gemini_card_save_look">Simpan gaya</string>
+    <string name="gemini_card_look_saved">Gaya disimpan</string>
+    <string name="gemini_card_nano_preview">Janaan Gaya Nano Banana</string>
+    <string name="gemini_welcome_message">Hai! Imbas atau import foto pakaian, atau minta saya suai padan pakaian dari almari anda. Saya menggunakan panggilan fungsi terbina dalam untuk mengenal pasti &amp; menyimpan pakaian, membina padanan acara, dan menjana flat-lay studio dengan Nano Banana.</string>
+
+    <!-- Smart Camera Live Recognition & Precision Review -->
+    <string name="scan_mode_auto">Kesan auto</string>
+    <string name="scan_live_searching">Halakan pada satu pakaian — sentuh untuk fokus</string>
+    <string name="scan_live_detected">Langsung: %1$s · %2$d%%</string>
+    <string name="scan_hint_move_closer">Dekatkan sedikit supaya memenuhi bingkai</string>
+    <string name="scan_flip_camera">Tukar kamera</string>
+    <string name="scan_focus_metered">Fokus pada pakaian</string>
+    <string name="scan_confidence_badge">%1$s · %2$d%% padanan</string>
+    <string name="scan_other_matches">Padanan terdekat (tekan untuk tukar)</string>
+    <string name="scan_detected_colors">Dikesan daripada foto</string>
+    <string name="scan_reanalyze_btn">Kenal pasti semula</string>
+
+    <!-- Local GPS Temperature & Weather Sync -->
+    <string name="weather_live_pill_format">%1$d° · %2$s</string>
+    <string name="weather_syncing_short">Menyelaras GPS…</string>
+    <string name="weather_menu_gps_live">Cuaca GPS semasa</string>
+    <string name="weather_menu_gps_city">GPS · %1$s</string>
+    <string name="weather_menu_gps_details">Terasa %1$d° · Kelembapan %2$d%%</string>
+    <string name="weather_menu_sync_now">Selaras GPS semasa</string>
+    <string name="weather_menu_refresh_gps">Segar semula cuaca GPS</string>
+    <string name="weather_menu_need_permission">Tekan untuk benarkan akses lokasi</string>
+    <string name="weather_menu_location_off">Hidupkan lokasi peranti (GPS)</string>
+    <string name="weather_menu_sync_failed">Gagal mendapatkan cuaca — tekan untuk cuba lagi</string>
+    <string name="weather_menu_presets_header">Pilihan manual</string>
+    <string name="weather_cond_sunny">Cerah</string>
+    <string name="weather_cond_clear_night">Malam cerah</string>
+    <string name="weather_cond_hot_humid">Panas &amp; lembap</string>
+    <string name="weather_cond_partly_cloudy">Berawan separa</string>
+    <string name="weather_cond_cloudy">Mendung</string>
+    <string name="weather_cond_breezy">Berangin</string>
+    <string name="weather_cond_cool">Sejuk</string>
+    <string name="weather_cond_cold">Dingin</string>
+    <string name="weather_cond_foggy">Berkabus</string>
+    <string name="weather_cond_drizzle">Gerimis</string>
+    <string name="weather_cond_rain">Hujan</string>
+    <string name="weather_cond_storm">Ribut petir</string>
+    <string name="weather_cond_snow">Bersalji</string>
+
+    <!-- Google Account Sign-In & Account Management -->
+    <string name="auth_google_cta">Teruskan dengan Google</string>
+    <string name="auth_google_signing_in">Menyambung ke Google…</string>
+    <string name="auth_or_email_divider">atau teruskan dengan e-mel</string>
+    <string name="auth_google_cancelled">Log masuk Google dibatalkan.</string>
+    <string name="auth_google_failed">Tidak dapat log masuk dengan Google. Sila cuba lagi.</string>
+    <string name="auth_email_failed">Pengesahan gagal: %1$s</string>
+    <string name="auth_reset_sent">Pautan tetapan semula kata laluan dihantar ke %1$s.</string>
+    <string name="profile_google_badge">Akaun Google</string>
+    <string name="profile_email_badge">Akaun E-mel</string>
+    <string name="profile_demo_badge">Profil Demo</string>
+    <string name="profile_google_row_title">Teruskan dengan Google</string>
+    <string name="profile_google_row_sub">Log masuk dengan akaun Google pada peranti ini</string>
+    <string name="profile_switch_google_title">Tukar akaun Google</string>
+    <string name="profile_switch_google_sub">Log masuk sebagai %1$s — tekan untuk tukar akaun</string>
+    <string name="profile_other_login_cta">Guna e-mel atau profil demo</string>
+
+    <!-- Daily Mix 3-Box Layout (Shirts + Combo, Footwear, Pants) -->
+    <string name="mix_box_shirts">Baju</string>
+    <string name="mix_box_shirts_combo">Baju · Kombo</string>
+    <string name="mix_box_footwear">Kasut</string>
+    <string name="mix_box_pants">Seluar</string>
+    <string name="mix_add_combo">+ Lapisan</string>
+    <string name="mix_remove_combo">Tunggal</string>
+    <string name="cd_add_shirt_combo">Padankan baju dengan lapisan luar</string>
+    <string name="cd_remove_shirt_combo">Buang lapisan kombo baju</string>
+    <string name="mix_empty_shirts">Tambah baju</string>
+    <string name="mix_empty_footwear">Tambah kasut</string>
+    <string name="mix_empty_pants">Tambah seluar</string>
+</resources>
